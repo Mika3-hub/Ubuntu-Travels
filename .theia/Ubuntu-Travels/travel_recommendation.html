@@ -1,31 +1,89 @@
 <!DOCTYPE html>
-<html>
-  <head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
     <title>Ubuntu Travels</title>
     <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
+</head>
 
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="contact.html">Contact Us</a>
-      <input type="text" placeholder="Search for recommendations..." />
-      <button type="button">Search</button>
-      <button type="reset">Reset</button>
-    </nav>
+<body>
 
-    <section id="home">
-      <div class="intro-box">
-        <h1>Welcome to Ubuntu Travels</h1>
+<!-- NAVBAR -->
+<nav>
+    <h1 class="logo">Ubuntu Travels</h1>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+    </ul>
+
+    <div class="search-bar">
+        <input type="text" placeholder="Search destinations...">
+        <button>Search</button>
+        <button>Reset</button>
+    </div>
+</nav>
+
+<!-- HOME SECTION -->
+<section id="home" class="home">
+    <div class="overlay">
+        <h2>Explore the World with Ubuntu Travels</h2>
         <p>
-          Discover the world's most breathtaking destinations with Ubuntu Travels.
-          Whether you're dreaming of sun-soaked beaches, mountain adventures, or
-          vibrant city escapes, we provide personalised travel recommendations
-          tailored just for you. Let us help you plan your perfect journey.
+            Discover breathtaking destinations, unique cultures, and unforgettable experiences.
+            At Ubuntu Travels, we believe in "I am because we are" — travel that connects people.
         </p>
-      </div>
-    </section>
+    </div>
+</section>
 
-  </body>
+<!-- SOCIALS -->
+<div class="socials">
+    <p>Follow us:</p>
+    <span>🌍</span>
+    <span>📸</span>
+    <span>🐦</span>
+</div>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about">
+    <h2>About Ubuntu Travels</h2>
+    <p>
+        Ubuntu Travels is dedicated to helping you discover the beauty of the world.
+        We specialize in personalized travel recommendations based on your interests.
+    </p>
+
+    <h3>Our Team</h3>
+
+    <div class="team">
+        <div class="member">
+            <h4>Delight Ngobeni</h4>
+            <p>Founder & Travel Expert</p>
+        </div>
+
+        <div class="member">
+            <h4>Sarah M.</h4>
+            <p>Destination Specialist</p>
+        </div>
+
+        <div class="member">
+            <h4>John K.</h4>
+            <p>Customer Support</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+<div id="results"></div>
+<script src="travel_recommendation.js"></script>
+</body>
 </html>
